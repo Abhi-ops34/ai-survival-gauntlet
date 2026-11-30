@@ -82,6 +82,8 @@ public class SurvivalArenaApp extends JFrame {
 
         Puzzle(int id, String phase, String title, String prompt,
                String officialAnswer, String gmClue, List<String> truthTokens) {
+         // Turn this into another class and pass those variables through .xml
+            
             this.id = id;
             this.phase = phase;
             this.title = title;
